@@ -1,5 +1,5 @@
 /**
- * Landmarks: the projects, surveyed. Vigil is the featured sheet; the rest are map
+ * Landmarks: the projects, surveyed. Neem is the featured sheet; the rest are map
  * sheets in duotone that develop into colour on hover. Opening one morphs the card
  * into a full survey record (shared-layout animation).
  */

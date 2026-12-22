@@ -2,6 +2,24 @@
 
 export const projects = [
   {
+    id: "000",
+    image: "/projects/neem.webp",
+    title: "NEEM",
+    subtitle: "AI Response Evaluation | Regression Testing | Runs in the Browser",
+    challenge:
+      "Swapping a model or editing a prompt quietly changes answers. Teams find out from users, because comparing hundreds of responses by hand is slow and exact-match tests flag every harmless rewording.",
+    solution:
+      "Built a browser-based evaluator that compares a baseline and a candidate set of answers against references. A Web Worker runs all-MiniLM-L6-v2 through ONNX Runtime Web, so semantic similarity is scored on the device with no third-party model calls. It flags answers below a calibrated threshold, warns when numbers drift (a delivery estimate going from 3 to 5 days still reads as similar), and keeps human review separate from raw scores.",
+    outcome:
+      "A live product with a 25-case support demo, CSV import and export, a case explorer and playground, Supabase accounts with private cloud snapshots, and optional Gemini case reviews behind an authenticated, rate-limited edge function. A prerendered landing page leads with the glass-face artwork.",
+    details:
+      "React 19, Vite, ONNX Runtime Web, Hugging Face tokenizers, Web Workers, Supabase (Auth, Postgres RPC, Edge Functions), Gemini API, Node test runner and Playwright browser tests; an optional Node collector pulls answers from any Chat Completions endpoint.",
+    href: "https://neem-ai.vercel.app/",
+    repo: "https://github.com/lisan-5/Neem-AI-Response-Evaluator",
+    stack: ["AI EVALUATION", "ONNX RUNTIME WEB", "REACT 19", "SUPABASE"],
+    metric: "On-device scoring",
+  },
+  {
     id: "00",
     image: "/projects/vigil.webp",
     title: "VIGIL",

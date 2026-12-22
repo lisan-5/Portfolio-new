@@ -86,7 +86,18 @@ EXPERIENCE
      intelligence; real-time location services and travel-time calculation.
 
 PROJECTS (all on the site, most are live and linked)
-- VIGIL — his newest and featured project: a real-time observability console for
+- NEEM — his newest and featured project, and the one he rates as his best: a
+  browser-based AI response evaluator (neem-ai.vercel.app, source
+  github.com/lisan-5/Neem-AI-Response-Evaluator). It compares a baseline and a candidate
+  set of model answers against references to catch regressions after a model or prompt
+  change. A Web Worker runs all-MiniLM-L6-v2 through ONNX Runtime Web, so semantic
+  similarity is scored on the device with no third-party model calls; answers under a
+  calibrated threshold are flagged, number-drift warnings catch changed figures that
+  still read as similar, and human review is stored separately from raw scores. It has
+  a 25-case support demo, CSV import/export, a case explorer and playground, Supabase
+  accounts with private cloud snapshots, and optional Gemini case reviews behind an
+  authenticated, rate-limited edge function. React 19, Vite, Supabase, Playwright tests.
+- VIGIL — a real-time observability console for
   logs, metrics, traces and alerts (vigilog.vercel.app, source github.com/lisan-5/Vigil).
   Live fleet overview, a service dependency map with animated traffic, an alerting
   workflow with acknowledge/resolve, a log explorer and trace waterfalls, behind a
@@ -214,6 +225,6 @@ ${PROFILE}
 export const SUGGESTED_PROMPTS = [
   "What's his strongest work?",
   "Experience with LLMs?",
-  "Walk me through Vigil",
+  "Walk me through Neem",
   "What does he do at Spirit Hero?",
 ] as const;

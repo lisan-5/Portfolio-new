@@ -46,7 +46,7 @@ const HELP: [string, string][] = [
   ["ls", "sections on this sheet"],
   ["cd <section>", "fly to a section — cd route"],
   ["projects", "every landmark"],
-  ["open <project>", "open a project record — open vigil"],
+  ["open <project>", "open a project record — open neem"],
   ["route", "the career, as a route"],
   ["skills", "the legend"],
   ["whereami", "coordinates under your cursor"],
@@ -398,7 +398,7 @@ export function TerminalConsole() {
               />
             </form>
             <div className="flex gap-1.5 overflow-x-auto border-t border-border px-4 py-2">
-              {["help", "projects", "route", "map", "open vigil", "sudo contact"].map((c) => (
+              {["help", "projects", "route", "map", "open neem", "sudo contact"].map((c) => (
                 <button
                   key={c}
                   type="button"
